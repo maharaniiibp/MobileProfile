@@ -7,11 +7,16 @@ class ProfilData {
   String telepon;
   String alamat;
   String tentang;
+
   int totalSks;
   int proyek;
   int sertifikat;
   int organisasi;
+
   List<String> keahlian;
+
+  // FOTO PROFILE
+  String? imagePath;
 
   ProfilData({
     required this.nama,
@@ -27,5 +32,6 @@ class ProfilData {
     required this.sertifikat,
     required this.organisasi,
     required this.keahlian,
+    this.imagePath,
   });
 }
